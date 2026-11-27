@@ -1,0 +1,9 @@
+{
+  "theme": "catppuccin-mocha",
+  "colors": {
+    "cursor": "#89b4fa",
+    "cursor_inactive": "#89b4fa40",
+    "header_active_text": "#89b4fa",
+    "line_number_current": "#89b4fa"
+  }
+}

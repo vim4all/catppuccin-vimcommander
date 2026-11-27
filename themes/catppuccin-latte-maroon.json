@@ -1,0 +1,9 @@
+{
+  "theme": "catppuccin-latte",
+  "colors": {
+    "cursor": "#e64553",
+    "cursor_inactive": "#e6455340",
+    "header_active_text": "#e64553",
+    "line_number_current": "#e64553"
+  }
+}

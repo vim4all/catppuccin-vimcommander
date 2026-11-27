@@ -1,0 +1,9 @@
+{
+  "theme": "catppuccin-macchiato",
+  "colors": {
+    "cursor": "#7dc4e4",
+    "cursor_inactive": "#7dc4e440",
+    "header_active_text": "#7dc4e4",
+    "line_number_current": "#7dc4e4"
+  }
+}

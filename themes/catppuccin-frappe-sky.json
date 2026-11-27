@@ -1,0 +1,9 @@
+{
+  "theme": "catppuccin-frappe",
+  "colors": {
+    "cursor": "#99d1db",
+    "cursor_inactive": "#99d1db40",
+    "header_active_text": "#99d1db",
+    "line_number_current": "#99d1db"
+  }
+}

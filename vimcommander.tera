@@ -1,0 +1,18 @@
+---
+whiskers:
+  version: "^2.5.1"
+  matrix:
+    - flavor
+    - accent
+  filename: "themes/catppuccin-{{ flavor.identifier }}-{{ accent }}.json"
+---
+{%- set color = flavor.colors[accent] -%}
+{
+  "theme": "catppuccin-{{ flavor.identifier }}",
+  "colors": {
+    "cursor": "#{{ color.hex }}",
+    "cursor_inactive": "#{{ color.hex }}40",
+    "header_active_text": "#{{ color.hex }}",
+    "line_number_current": "#{{ color.hex }}"
+  }
+}
